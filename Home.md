@@ -5,7 +5,6 @@
 
 ### week 1. Fundamentals: web technologies and tools
 homework: git, html, css, bootstrap, JavaScript
-- https://www.codecademy.com/learn/learn-git
 - https://www.codecademy.com/learn/learn-html-css
 - https://www.codecademy.com/learn/make-a-website
 - https://www.codecademy.com/learn/learn-javascript
