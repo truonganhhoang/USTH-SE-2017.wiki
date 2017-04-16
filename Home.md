@@ -19,23 +19,22 @@ group project:
 - make groups of three
 - choose one component from [h5p](https://h5p.org/content-types-and-applications) that you want to develop as a web component.
 
-### week 3. Software Process and Agile Methods 
-homework: angularjs, pivotal tracker 
+### week 3. Software Process, Agile Methods and User Stories
+homework: Angular, Pivotal Tracker 
 - http://courses.angularclass.com/courses/enrolled/73288
 - https://www.edx.org/course/introduction-mongodb-using-mean-stack-mongodbx-m101x-0
 
-- create stories and tasks in pivotal trackers
+group project: update user stories, tasks,
+- create stories and tasks in [Pivotal Trackers](https://www.pivotaltracker.com/)
 - start development, using [Angular2 Starer](https://github.com/AngularClass/angular2-webpack-starter)
 
-### Week 4. Software requirements: use cases, user stories 
-group project: update user stories, tasks,
-
-### week 5. Software design: design patterns, responsive UI
-
-
-### week 6. Software quality: unit testing, e2e testing, continuous integration
+### week 4. Software quality: unit testing, e2e testing 
  - http://www.protractortest.org/#/tutorial
  - https://openclassrooms.com/courses/test-your-website-s-interface
+
+### week 5. continuous integration
+
+### week 6. Software design: design patterns, UI and UX
 
 ### week 7. Deployment
 Heroku
