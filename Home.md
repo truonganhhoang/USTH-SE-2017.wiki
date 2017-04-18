@@ -32,7 +32,8 @@ group project: update user stories, tasks,
  - http://www.protractortest.org/#/tutorial
  - https://openclassrooms.com/courses/test-your-website-s-interface
 
-### week 5. continuous integration
+### week 5. continuous integration & DevOps
+https://www.udacity.com/course/intro-to-devops--ud611
 
 ### week 6. Software design: design patterns, UI and UX
 
