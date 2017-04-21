@@ -18,6 +18,7 @@ homework 2: ruby, rails
 group project:
 - make groups of three
 - choose one component from [h5p](https://h5p.org/content-types-and-applications) that you want to develop as a web component.
+- unit testing
 
 ### week 3. Software Process, Agile Methods and User Stories
 homework: Angular, Pivotal Tracker 
@@ -28,7 +29,7 @@ group project: update user stories, tasks,
 - create stories and tasks in [Pivotal Trackers](https://www.pivotaltracker.com/)
 - start development, using [Angular2 Starer](https://github.com/AngularClass/angular2-webpack-starter)
 
-### week 4. Software quality: unit testing, e2e testing 
+### week 4. Software quality: e2e testing 
  - http://www.protractortest.org/#/tutorial
  - https://openclassrooms.com/courses/test-your-website-s-interface
 
