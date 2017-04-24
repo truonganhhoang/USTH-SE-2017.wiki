@@ -20,19 +20,20 @@ group project:
 - choose one component from [h5p](https://h5p.org/content-types-and-applications) that you want to develop as a web component.
 - unit testing and test driven development: TDD with junit and for a simple program
 
-### week 3. Software Process, Agile Methods and User Stories
-homework: Angular, Pivotal Tracker 
+### week 3. Software Process, Agile Methods, BDD and User Stories
+homework: Angular, BDD
 - http://courses.angularclass.com/courses/enrolled/73288
 - testing user interface: https://openclassrooms.com/courses/test-your-website-s-interface/
 - https://www.edx.org/course/introduction-mongodb-using-mean-stack-mongodbx-m101x-0
 
-group project: update user stories, tasks,
-- create stories and tasks in [Pivotal Trackers](https://www.pivotaltracker.com/)
+group project: complete user stories, tests for the component of your group
+- create stories and and tests in spec.feature file in /projects/<component-name> folder 
 - start development, using [Angular2 Starer](https://github.com/AngularClass/angular2-webpack-starter)
+- write test code for the spec.feture file
 
-### week 4. Software quality: e2e testing 
- - http://www.protractortest.org/#/tutorial
- - https://openclassrooms.com/courses/test-your-website-s-interface
+### week 4. Software development with BDD
+ - develop your component in BDD way
+ - manage projects with [Pivotal Trackers](https://www.pivotaltracker.com/)
 
 ### week 5. continuous integration & DevOps
 https://www.udacity.com/course/intro-to-devops--ud611
