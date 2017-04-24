@@ -24,7 +24,6 @@ group project:
 homework: Angular, BDD
 - http://courses.angularclass.com/courses/enrolled/73288
 - testing user interface: https://openclassrooms.com/courses/test-your-website-s-interface/
-- https://www.edx.org/course/introduction-mongodb-using-mean-stack-mongodbx-m101x-0
 
 group project: complete user stories, tests for the component of your group
 - create stories and and tests in spec.feature file in /projects/<component-name> folder 
@@ -34,6 +33,7 @@ group project: complete user stories, tests for the component of your group
 ### week 4. Software development with BDD
  - develop your component in BDD way
  - manage projects with [Pivotal Trackers](https://www.pivotaltracker.com/)
+ - https://www.edx.org/course/introduction-mongodb-using-mean-stack-mongodbx-m101x-0
 
 ### week 5. continuous integration & DevOps
 https://www.udacity.com/course/intro-to-devops--ud611
