@@ -21,11 +21,9 @@ group project:
 - unit testing and test driven development: TDD with junit and for a simple program
 
 ### week 3. Software Process, Agile Methods and User Stories
-classwork: 
-- testing user interface: https://openclassrooms.com/courses/test-your-website-s-interface/
-
 homework: Angular, Pivotal Tracker 
 - http://courses.angularclass.com/courses/enrolled/73288
+- testing user interface: https://openclassrooms.com/courses/test-your-website-s-interface/
 - https://www.edx.org/course/introduction-mongodb-using-mean-stack-mongodbx-m101x-0
 
 group project: update user stories, tasks,
@@ -41,7 +39,7 @@ https://www.udacity.com/course/intro-to-devops--ud611
 
 ### week 6. Software design: design patterns, UI and UX
 
-### week 7. Deployment
+### week 7. Documentation and deployment
 Heroku
 
 ### week 8. Reviews
