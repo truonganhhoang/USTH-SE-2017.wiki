@@ -35,13 +35,14 @@ group project: complete user stories, tests for the component of your group
  - manage projects with [Pivotal Trackers](https://www.pivotaltracker.com/)
  - https://www.edx.org/course/introduction-mongodb-using-mean-stack-mongodbx-m101x-0
 
-### week 5. continuous integration & DevOps
-https://www.udacity.com/course/intro-to-devops--ud611
+### week 5. Refactor, code review and deployment
+homework: 
+ - https://www.udacity.com/course/intro-to-devops--ud611
 
-### week 6. Software design: design patterns, UI and UX
+group projects:
+ - deploy to https://www.heroku.com/
 
-### week 7. Documentation and deployment
-Heroku
-
-### week 8. Reviews
-
+### week 6. Documentation 
+group projects:
+ - write a final report for your group project
+ - project presentations and oral exam
