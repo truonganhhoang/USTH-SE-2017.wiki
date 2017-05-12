@@ -40,7 +40,7 @@ homework:
  - https://www.udacity.com/course/intro-to-devops--ud611
 
 group projects:
- - deploy to https://www.heroku.com/
+ - deploy to https://www.heroku.com/, add the link to readme.md
 
 ### week 6. Documentation 
 group projects:
