@@ -3,7 +3,7 @@
 ## Course Plan
 
 ### week 1. Fundamentals: web technologies and tools
-homework: git, html, css, bootstrap, JavaScript
+homework 1: git, html, css, bootstrap, JavaScript
 - https://www.codecademy.com/learn/learn-html-css
 - https://www.codecademy.com/learn/make-a-website
 - https://www.codecademy.com/learn/learn-javascript
@@ -21,7 +21,7 @@ group project:
 - unit testing and test driven development: TDD with junit and for a simple program
 
 ### week 3. Software Process, Agile Methods, BDD and User Stories
-homework: Angular, BDD
+homework 3: Angular, BDD
 - http://courses.angularclass.com/courses/enrolled/73288
 - testing user interface: https://openclassrooms.com/courses/test-your-website-s-interface/
 
@@ -36,7 +36,7 @@ group project: complete user stories, tests for the component of your group
  - https://www.edx.org/course/introduction-mongodb-using-mean-stack-mongodbx-m101x-0
 
 ### week 5. Refactor, code review and deployment
-homework: 
+homework 4: 
  - https://www.udacity.com/course/intro-to-devops--ud611
 
 group projects:
