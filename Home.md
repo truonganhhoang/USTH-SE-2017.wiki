@@ -44,5 +44,5 @@ group projects:
 
 ### week 6. Documentation 
 group projects:
- - write a final report for your group project
+ - [write a final report for your group project](https://truonganhhoang.gitbooks.io/usth-se-2017/content/)
  - project presentations and oral exam
